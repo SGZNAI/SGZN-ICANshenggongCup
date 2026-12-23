@@ -18,3 +18,7 @@
 
 - [物流无人机窗户用 ArUco 码](地图材料/城市应急物资投送任务/ArUco码A4横向打印版_24张_黑码20cm.docx)（A4 横向打印，共 24 张，黑码尺寸 20 cm）
 - [物资投送仿真工作空间（ZIP）](地图材料/城市应急物资投送任务/仿真包/demo_delivery_ws.zip)
+
+## Jetson Nano 版本更新教程
+
+- [jetson-tools 2.13.8 的 SHA-256 校验文件](Jetson%20Nano%20版本更新教程/jetson-tools-2.13.8.tar.gz.sha256)
